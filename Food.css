@@ -1,0 +1,307 @@
+body{
+    margin: 0;
+    /* overflow-x: hidden; */
+}
+
+
+header{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: white;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.icon{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon:hover{
+    background: #ddd;
+}
+
+header h2{
+    margin: 0;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+main .container{    
+    margin-top: 30px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 120px 50px 50px 70px;
+
+}
+
+.box{
+   text-align: center;
+       
+}
+
+.box img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.box h2{
+    margin: 10px 0;
+    font-size: 29px;
+    font-weight: normal;
+    line-height: 1;
+}
+
+.box p{
+    font-size: 16px;
+    line-height: 1.9;
+    margin-top: 10px;
+    text-align: center;    
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+button{
+    height: 38px;
+    width: 38px;
+    background-color: white;
+    border:0px;
+}
+
+button:hover{
+    height: 38px;
+    width: 38px;
+    color: white;
+    background-color: black;
+    border:0px;
+    cursor: pointer;
+}
+button.active{
+    color: white;
+    background-color: black;
+}
+
+.line{
+    height: 0px;
+    width:100%;
+    border:0.5px solid #ddd;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.workimg{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.mid p{
+    padding-left: 100px;
+    padding-right: 100px;  
+        
+}
+
+.footer{
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 40px;
+    /* border-top: 1px solid #ddd; */
+}
+
+
+.footer1,
+.footer2,
+.footer3{
+    flex: 1;
+}
+
+
+.footer h1{
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+
+.footer1 p{
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+
+.lorem,
+.ipsum{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.lorem{
+    border-bottom: 1px solid #ddd;
+}
+
+.lorem img,
+.ipsum img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.lorem h1,
+.ipsum h1{
+    font-size: 22px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+.footer3 span{
+    display: inline-block;
+    background: #666;
+    color: white;
+    font-size: 14px;
+    padding: 4px 10px;
+    margin: 4px;
+}
+
+.footer3 
+
+.active-tag{
+    background: black !important;
+}
+
+/* Tablet */
+@media (max-width: 992px){
+
+    .container{
+        grid-template-columns: repeat(2,1fr);
+        width: 95%;
+        margin: 120px auto 40px;
+    }
+
+    .box h2{
+        font-size: 24px;
+    }
+
+    .mid p{
+        padding: 0 50px;
+    }
+
+    .footer{
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+/* Mobile */
+@media (max-width: 768px){
+
+    header{
+        height: 80px;
+        padding: 0 15px;
+    }
+
+    header h2{
+        font-size: 20px;
+    }
+
+    .container{
+        grid-template-columns: 1fr;
+        width: 95%;
+        margin: 100px auto 30px;
+    }
+
+    .box h2{
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .box p{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .workimg{
+        max-width: 100%;
+    }
+
+    .mid p{
+        padding: 0 20px;
+    }
+
+    .footer{
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .footer h1{
+        font-size: 24px;
+    }
+
+    .footer1 p{
+        font-size: 16px;
+    }
+
+    .btn-container{
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
+/* Small Mobile */
+@media (max-width: 480px){
+
+    header{
+        justify-content: space-between;
+        padding: 0 10px;
+    }
+
+    header h2{
+        font-size: 18px;
+    }
+
+    .icon{
+        width: 25px;
+    }
+
+    .box h2{
+        font-size: 20px;
+    }
+
+    .box p{
+        font-size: 14px;
+    }
+
+    .mid p{
+        padding: 0 10px;
+    }
+
+    button{
+        width: 34px;
+        height: 34px;
+    }
+}
